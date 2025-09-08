@@ -1,0 +1,22 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+div{
+    animation-name: d1;
+    animation-duration: 10s;
+    animation-delay: 2s;
+    height: 30px;
+    width: 400px;
+    background-color: green;
+}
+@keyframes d1{
+    from{
+        background-color: green;
+        width: 0;
+    }
+    to{
+       
+        width: 400px;
+    }
+}
